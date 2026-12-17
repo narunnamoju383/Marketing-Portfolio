@@ -1,0 +1,64 @@
+media:
+  input: img
+  output: img
+
+content:
+  - name: home
+    label: Home
+    type: file
+    path: index.html
+    format: code
+
+  - name: about
+    label: About
+    type: file
+    path: about.html
+    format: code
+
+  - name: work
+    label: Work
+    type: file
+    path: work.html
+    format: code
+
+  - name: doctors
+    label: For Doctors & Clinics
+    type: file
+    path: doctors.html
+    format: code
+
+  - name: app-builders
+    label: For App Builders
+    type: file
+    path: app-builders.html
+    format: code
+
+  - name: resources
+    label: Resources
+    type: file
+    path: resources.html
+    format: code
+
+  - name: first-100-users
+    label: "Guide: First 100 Users"
+    type: file
+    path: first-100-users.html
+    format: code
+
+  - name: google-listing-checklist
+    label: "Guide: Google Listing Checklist"
+    type: file
+    path: google-listing-checklist.html
+    format: code
+
+  - name: contact
+    label: Contact
+    type: file
+    path: contact.html
+    format: code
+
+  - name: styles
+    label: Styles (CSS)
+    type: file
+    path: css/style.css
+    format: code
