@@ -62,3 +62,21 @@ content:
     type: file
     path: css/style.css
     format: code
+
+  - name: rules
+    label: "Guide: NMC Rules"
+    type: file
+    path: rules.html
+    format: code
+
+  - name: privacy-policy
+    label: "Privacy Policy"
+    type: file
+    path: privacy-policy.html
+    format: code
+
+  - name: terms
+    label: "Terms"
+    type: file
+    path: terms.html
+    format: code
