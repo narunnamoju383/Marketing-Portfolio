@@ -3,7 +3,7 @@
 (() => {
   const GA4_ID = 'G-8WJNKEXPTD';
   const CLARITY_ID = 'zi6bbun1wc';
-  const META_PIXEL_ID = ''; // Meta Events Manager > Dataset ID
+  const META_PIXEL_ID = ''; // Meta Events Manager > Dataset ID. Also allow connect.facebook.net and www.facebook.com in _headers
 
   // Count the live site only, not local previews
   if (!/(^|\.)narunnamoju\.com$/.test(location.hostname)) return;
